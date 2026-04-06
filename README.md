@@ -1,0 +1,1 @@
+# nota_manhalov_ai_project
