@@ -1,1 +1,1 @@
-# nota_manhalov_ai_project
+# Nota AI project (HLAA 2026)
