@@ -1,0 +1,299 @@
+{
+	"additionalNodes": [],
+	"additionalParameters": {
+		"root": {
+			"height": 128,
+			"width": 216
+		}
+	},
+	"inputs": [],
+	"outputs": [],
+	"properties": {
+		"65azDnpIC7qarZZgFkEuNRJEOq4GTLdh": {
+			"height": 60,
+			"title": "sequence",
+			"width": 143,
+			"x": 866,
+			"y": -187
+		},
+		"BCFVimC8fJxj1s7SZgRvAxW9lnHlgmVM": {
+			"height": 72,
+			"title": "wait",
+			"width": 131,
+			"x": 1585,
+			"y": 24
+		},
+		"F74jOqhaZRgxkfA58mjWGFv8Hb77jAsz": {
+			"height": 94,
+			"title": "store",
+			"width": 223,
+			"x": 1208,
+			"y": -282
+		},
+		"Hd5adwVhzZ2RzhHQB5P8OdQskoje7HSf": {
+			"height": 92,
+			"title": "store",
+			"width": 323,
+			"x": 1206,
+			"y": -167
+		},
+		"N8ye9OfdpgDm6e6rY1GSszZKOVcEUmmV": {
+			"height": 70,
+			"title": "roleSplit",
+			"width": 202,
+			"x": 336,
+			"y": 20
+		},
+		"RUUofigx2kiQpWr2toCCoyEcEDkYxz4e": {
+			"height": 70,
+			"title": "parallel",
+			"width": 202,
+			"x": 1208,
+			"y": -31
+		},
+		"Rkyxgz4i6MdE6YP5u3RbQUimUw43ojQL": {
+			"height": 94,
+			"title": "store",
+			"width": 1543,
+			"x": 1124,
+			"y": 329
+		},
+		"XLSEi6bEMp9js2YIJGcKMritvWCnaMV2": {
+			"height": 92,
+			"title": "store",
+			"width": 131,
+			"x": 1130,
+			"y": 108
+		},
+		"d4Xkp53pq9QaIYsKEjjmCyq4MIreMdyh": {
+			"height": 92,
+			"title": "store",
+			"width": 131,
+			"x": 1212,
+			"y": -392
+		},
+		"lX0ZVrBcQeCvecE8O5JumilLUutqhU0z": {
+			"height": 112,
+			"title": "formation.move",
+			"width": 534,
+			"x": 1426,
+			"y": 432
+		},
+		"mtRBMmcNtU542qYBXCQPonn5xNw7UCYG": {
+			"height": 72,
+			"title": "wait",
+			"width": 131,
+			"x": 1428,
+			"y": 538
+		},
+		"t87VWOWpPxznxQxevX6UcppeTiU3JJ8Q": {
+			"height": 94,
+			"title": "store",
+			"width": 319,
+			"x": 1126,
+			"y": 215
+		},
+		"te9QUrMbsdGmCS4Q48TSfbQkrPTo0wtV": {
+			"height": 90,
+			"title": "Common.relativeMove",
+			"width": 382,
+			"x": 1584,
+			"y": -82
+		},
+		"tkEgITYWCJYXcrBt4lJ4FfnUoP9Ay9uz": {
+			"height": 60,
+			"title": "sequence",
+			"width": 143,
+			"x": 863,
+			"y": 228
+		},
+		"znsIbiUcxqZx5tM9PZBNNtDjTsWbmVfF": {
+			"height": 70,
+			"title": "parallel",
+			"width": 202,
+			"x": 1125,
+			"y": 464
+		}
+	},
+	"roles": [ {
+		"categories": [ "nota_manhalov_ai_project.maverik_leader" ],
+		"name": "Role 1"
+	}, {
+		"categories": [ "nota_manhalov_ai_project.peewee_folower" ],
+		"name": "Role 2"
+	} ],
+	"root": {
+		"children": [ {
+			"children": [ {
+				"children": [],
+				"id": "d4Xkp53pq9QaIYsKEjjmCyq4MIreMdyh",
+				"nodeType": "luaCommand",
+				"parameters": [ {
+					"name": "var",
+					"value": "leader"
+				}, {
+					"name": "value",
+					"value": "units[1]"
+				}, {
+					"name": "scriptName",
+					"value": "store"
+				} ],
+				"scriptName": "store"
+			}, {
+				"children": [],
+				"id": "F74jOqhaZRgxkfA58mjWGFv8Hb77jAsz",
+				"nodeType": "luaCommand",
+				"parameters": [ {
+					"name": "var",
+					"value": "wind"
+				}, {
+					"name": "value",
+					"value": "map.Wind()"
+				}, {
+					"name": "scriptName",
+					"value": "store"
+				} ],
+				"scriptName": "store"
+			}, {
+				"children": [],
+				"id": "Hd5adwVhzZ2RzhHQB5P8OdQskoje7HSf",
+				"nodeType": "luaCommand",
+				"parameters": [ {
+					"name": "var",
+					"value": "perpendicular_norm_wind"
+				}, {
+					"name": "value",
+					"value": "{x=-wind.normDirZ, z=wind.normDirX}"
+				}, {
+					"name": "scriptName",
+					"value": "store"
+				} ],
+				"scriptName": "store"
+			}, {
+				"children": [ {
+					"children": [],
+					"id": "te9QUrMbsdGmCS4Q48TSfbQkrPTo0wtV",
+					"nodeType": "luaCommand",
+					"parameters": [ {
+						"name": "dist",
+						"value": "{x = wind.normDirX*100, z = wind.normDirZ*100}"
+					}, {
+						"name": "fight",
+						"value": "false"
+					}, {
+						"name": "scriptName",
+						"value": "Common.relativeMove"
+					} ],
+					"scriptName": "Common.relativeMove"
+				}, {
+					"children": [],
+					"id": "BCFVimC8fJxj1s7SZgRvAxW9lnHlgmVM",
+					"nodeType": "wait",
+					"parameters": [ {
+						"name": "time",
+						"value": 3
+					} ]
+				} ],
+				"id": "RUUofigx2kiQpWr2toCCoyEcEDkYxz4e",
+				"nodeType": "parallel",
+				"parameters": [ {
+					"name": "mode",
+					"value": "any-success"
+				} ]
+			} ],
+			"id": "65azDnpIC7qarZZgFkEuNRJEOq4GTLdh",
+			"nodeType": "sequence",
+			"parameters": []
+		}, {
+			"children": [ {
+				"children": [],
+				"id": "XLSEi6bEMp9js2YIJGcKMritvWCnaMV2",
+				"nodeType": "luaCommand",
+				"parameters": [ {
+					"name": "var",
+					"value": "followers"
+				}, {
+					"name": "value",
+					"value": "units"
+				}, {
+					"name": "scriptName",
+					"value": "store"
+				} ],
+				"scriptName": "store"
+			}, {
+				"children": [],
+				"id": "t87VWOWpPxznxQxevX6UcppeTiU3JJ8Q",
+				"nodeType": "luaCommand",
+				"parameters": [ {
+					"name": "var",
+					"value": "new_position"
+				}, {
+					"name": "value",
+					"value": "Vec3(Spring.GetUnitPosition(leader))"
+				}, {
+					"name": "scriptName",
+					"value": "store"
+				} ],
+				"scriptName": "store"
+			}, {
+				"children": [],
+				"id": "Rkyxgz4i6MdE6YP5u3RbQUimUw43ojQL",
+				"nodeType": "luaCommand",
+				"parameters": [ {
+					"name": "var",
+					"value": "followers_formation_vector"
+				}, {
+					"name": "value",
+					"value": "(function() local f={}; local f_count = #followers; local p=perpendicular_norm_wind; for i=1, f_count do local offset=(i-(f_count+1)/2)*30 f[i]=Vec3(p.x*offset,0,p.z*offset); end; return f; end)()"
+				}, {
+					"name": "scriptName",
+					"value": "store"
+				} ],
+				"scriptName": "store"
+			}, {
+				"children": [ {
+					"children": [],
+					"id": "lX0ZVrBcQeCvecE8O5JumilLUutqhU0z",
+					"nodeType": "luaCommand",
+					"parameters": [ {
+						"name": "position",
+						"value": "new_position"
+					}, {
+						"name": "formation",
+						"value": "followers_formation_vector"
+					}, {
+						"name": "fight",
+						"value": "false"
+					}, {
+						"name": "scriptName",
+						"value": "formation.move"
+					} ],
+					"scriptName": "formation.move"
+				}, {
+					"children": [],
+					"id": "mtRBMmcNtU542qYBXCQPonn5xNw7UCYG",
+					"nodeType": "wait",
+					"parameters": [ {
+						"name": "time",
+						"value": 5
+					} ]
+				} ],
+				"id": "znsIbiUcxqZx5tM9PZBNNtDjTsWbmVfF",
+				"nodeType": "parallel",
+				"parameters": [ {
+					"name": "mode",
+					"value": "any-success"
+				} ]
+			} ],
+			"id": "tkEgITYWCJYXcrBt4lJ4FfnUoP9Ay9uz",
+			"nodeType": "sequence",
+			"parameters": []
+		} ],
+		"id": "N8ye9OfdpgDm6e6rY1GSszZKOVcEUmmV",
+		"nodeType": "roleSplit",
+		"parameters": [ {
+			"name": "mode",
+			"value": "all-success"
+		} ]
+	}
+}
